@@ -1,13 +1,4 @@
 
-buzut logo
-
-    Home
-    À propos
-    Contact
-
-21 janvier 2017 (update)
-101 commandes indispensables sous linux
-Linux 88 commentaires	
 
 Voici un article qui sera complété au fur et à mesure de mes découvertes. Il condense un peu plus d’une centaine de commandes qu’il est utile de connaitre sous linux, que ce soit sur un desktop/laptop ou un serveur, gardez-les sous la main, elles vous seront toujours utiles ! Gardez bien à l’esprit que ce post ne peut en aucune façon se substituer au fameux « man », c’est plutôt un cookbook des commandes qui reviennent le plus.
 Plan de l’article
