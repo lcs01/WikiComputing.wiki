@@ -1,0 +1,1 @@
+PPA : Les Personal Package Archives (PPAs) (Archives Personnelles de Paquets) sont des dépôts de logiciels conçus pour les utilisateurs d'Ubuntu et sont plus faciles à utiliser que d'autres dépôts tiers. Les PPA sont souvent utilisés pour distribuer des logiciels avant leur sortie officielle afin qu'ils soient testés.
