@@ -27,3 +27,31 @@ Pour le
 sudo apt autoremove --purge
 pense à le passer une fois par trimestre.
 s
+
+
+
+Debian : systeme d’exploitation
+
+test unitaire : envoyer une fonction directement 
+ rouge vert bleu 
+
+
+natif native 
+
+
+Apple :
+Macintosh 
+Iphone 
+Os iOs 
+
+Windows
+Linux
+
+
+bash : 
+triggers 
+
+
+
+refacto 
+factoring 
