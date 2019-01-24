@@ -14,3 +14,16 @@ Prelink :
 Pre load : 
 
 
+Dépot : 
+
+
+optimisation :
+de temps en temps tu peux passer un :
+[[ $(dpkg -l | grep ^rc) ]] && sudo dpkg -P $(dpkg -l | grep ^rc | tr -s " " | cut -d " " -f 2)
+Qui élimine d'éventuels paquets qui seraient en mode rc
+man dpkg-query
+explique les statuts 
+Pour le 
+sudo apt autoremove --purge
+pense à le passer une fois par trimestre.
+s
