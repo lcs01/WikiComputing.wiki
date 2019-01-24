@@ -55,3 +55,10 @@ triggers
 
 refacto 
 factoring 
+
+
+control f = c’est sur tout lancer recherche 
+
+
+---------------------------------------------------------------
+git : push , branch, commit, merge 
